@@ -1,0 +1,29 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: pink;
+  color: white;
+  text-align: center;
+}
+.page {
+  display: none;
+}
+.page.active {
+  display: block;
+}
+.subtext {
+  color: black;
+  font-size: 18px;
+}
+button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  background: linear-gradient(to right, pink, purple);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
